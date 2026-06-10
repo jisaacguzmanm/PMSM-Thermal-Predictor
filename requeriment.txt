@@ -1,0 +1,22 @@
+pandas
+numpy
+scikit-learn
+joblib
+fastapi
+uvicorn
+pydantic
+matplotlib
+seaborn
+
+
+python --version
+pip --version
+
+
+Crea (opcional pero recomendado) un entorno virtual
+Esto evita conflictos entre proyectos.
+
+python -m venv venv
+venv\Scripts\activate
+
+pip install pandas numpy scikit-learn joblib fastapi uvicorn pydantic matplotlib seaborn

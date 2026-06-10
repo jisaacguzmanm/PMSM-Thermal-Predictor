@@ -1,0 +1,24 @@
+# Datos
+data/
+Otros/
+
+# Modelos
+models/
+*.joblib
+
+# Archivos grandes
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
