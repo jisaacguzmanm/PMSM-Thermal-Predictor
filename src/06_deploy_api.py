@@ -3,8 +3,8 @@ import joblib
 import numpy as np
 import datetime
 
-# Cargar el modelo entrenado (pipeline)
-model = joblib.load("models/pipeline.pkl")
+    # Cargar el modelo entrenado (pipeline)
+model = joblib.load("models/thermal_pipeline.joblib")
 
 app = Flask(__name__)
 
@@ -17,7 +17,7 @@ def predict():
     """
     Espera datos en formato JSON:
     {
-      "features": [Vdc, Iq, Id, Speed, Torque, AmbientTemp, ...]
+    "features": [Vdc, Iq, Id, Speed, Torque, AmbientTemp, ...]
     }
     """
     data = request.get_json(force=True)

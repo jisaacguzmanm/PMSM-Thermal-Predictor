@@ -12,7 +12,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.model_selection import TimeSeriesSplit
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
-FEAT_PATH = "data/features.parquet"
+FEAT_PATH = "data/dataset/features.parquet"
 MODEL_OUT = "models/thermal_pipeline.joblib"
 ISO_OUT = "models/iso_resid.joblib"
 N_SPLITS = 5

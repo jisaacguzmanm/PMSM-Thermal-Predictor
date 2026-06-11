@@ -8,8 +8,8 @@ import pandas as pd
 import numpy as np
 import os
 
-DATA_IN = r"C:\Users\jisaa\Desktop\Proyecto_PMSM_Thermal\data\measures_v2_preprocessed.csv"
-OUT_F = "data/features.parquet"
+DATA_IN = "data/dataset/measures_v2_preprocessed.csv"
+OUT_F = "data/dataset/features.parquet"
 
 # Ajusta horizon en segundos/pasos según tu frecuencia. Si el índice es datetime y RESAMPLE_FREQ en 02_preprocessing
 HORIZON = 30  # número de pasos en el futuro (si tus datos son 1s -> 30s)

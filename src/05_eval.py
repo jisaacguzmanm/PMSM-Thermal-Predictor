@@ -15,7 +15,7 @@ from sklearn.metrics import (
     accuracy_score
 )
 
-FEAT_PATH = "data/features.parquet"
+FEAT_PATH = "data/dataset/features.parquet"
 MODEL_PATH = "models/thermal_pipeline.joblib"
 ISO_PATH = "models/iso_resid.joblib"
 

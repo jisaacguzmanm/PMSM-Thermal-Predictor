@@ -1,0 +1,50 @@
+Listado de rutas de carpetas para el volumen OS
+El número de serie del volumen es 000000B8 5A18:ADFB
+C:.
+¦   .gitignore
+¦   estructura.txt
+¦   readme.md
+¦   requeriment.txt
+¦   
++---.vscode
+¦       settings.json
+¦       
++---app
+¦       app_fastapi.py
+¦       
++---data
+¦   ¦   measures_v2.csv
+¦   ¦   
+¦   +---dataseet
+¦   ¦       measures_v2.csv
+¦   ¦       
+¦   +---eda_outputs
+¦   +---raw
+¦           measures_v2.csv
+¦           pmsm_raw.csv
+¦           
++---models
+¦       thermal_pipeline.joblib
+¦       
++---notebooks
+¦       pipeline_crispdm.ipynb
+¦       Pmsm.ipynb
+¦       
++---Otros
+¦       correlation.csv
+¦       correlation.png
+¦       documento.docx
+¦       index.html
+¦       measures_v2_preprocessed.csv
+¦       missing.csv
+¦       temperatures_timeseries.png
+¦       
++---src
+        01_eda.py
+        02_preprocessing.py
+        03_feature_engineering.py
+        04_train.py
+        05_eval.py
+        06_deploy_api.py
+        pruebas.py
+        

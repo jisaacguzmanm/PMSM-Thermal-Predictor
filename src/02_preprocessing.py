@@ -6,8 +6,8 @@ Ejecutar: python src/02_preprocessing.py
 import pandas as pd
 import os
 
-DATA_IN = "data\measures_v2.csv"
-DATA_OUT = "data\measures_v2_preprocessed.csv"
+DATA_IN = "data/raw/measures_v2.csv"
+DATA_OUT = "data/dataset/measures_v2_preprocessed.csv"
 RESAMPLE_FREQ = None  # p.ej. '1S' o '100L' ; si None, mantiene índice original
 
 def load_and_align(path):
